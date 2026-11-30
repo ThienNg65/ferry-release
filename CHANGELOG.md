@@ -2,6 +2,48 @@
 
 Public release notes for Ferry. Download binaries from [Releases](../../releases).
 
+## 1.7.0 (2026-11-30)
+
+### Features
+
+* **editor:** upgrade built-in editor with multi-tab, resizable layout, DevOps linting, and code personalization
+* **macos:** native sandboxed Mac App Store shell (Phase 2, #213)
+* **macos:** native WKWebView shell running the Vue UI and sidecar over stdio (M1)
+* **macos:** persist picked files and folders with security-scoped bookmarks (M2)
+* **mas:** hide update controls when an app store manages updates
+* **mas:** sign and package Ferry as a Mac App Store .pkg
+* **mas:** sign and package Ferry.app as a Mac App Store .pkg
+* **mas:** store-managed detection for Mac App Store and sandbox entitlements
+* **sites:** export saved sites to standard OpenSSH config
+* **ssh:** add per-host SSH port forwarding manager (-L/-R tunnels)
+
+### Bug Fixes
+
+* **files:** refresh archive operation target directories
+* **macos:** keep fs grants out of the sidecar's bookmarks.json; add scripted self-test hook (M3)
+* **macos:** open external HTTPS links from WKWebView
+* **mas:** add network.server entitlement so Neutralino's local server can start in the sandbox
+* **mas:** escape backslashes when building plutil key paths
+* **session:** unify session teardown, IPC error codes and synced UI prefs
+* **ssh:** block remote-root aliases before recursive deletion
+* **ssh:** bound remote SFTP read stream completion
+
+### Documentation
+
+* **legal:** cover macOS in Terms and bump legal version to 1.2
+* **legal:** cover macOS in Terms security notice and bump legal version to 1.2
+* **legal:** macOS privacy policy and legal version 1.1
+* **macos:** local signing identity section
+* replace local signing identity section with dev-build note
+
+### Code Refactoring
+
+* **mas:** fold signing and pkg packaging into pack-macos
+
+### Tests
+
+* restore localStorage in happy-dom tests on Node 25+
+
 ## 1.6.0 (2026-11-27)
 
 ### Features
