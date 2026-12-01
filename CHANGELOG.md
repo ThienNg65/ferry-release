@@ -2,6 +2,12 @@
 
 Public release notes for Ferry. Download binaries from [Releases](../../releases).
 
+## 1.8.0 (2026-12-01)
+
+### Features
+
+* **ui:** apply 2026-12-01 UI audit (phases 0–7, Log Tail LT-A–LT-D)
+
 ## 1.7.1 (2026-12-01)
 
 ### Bug Fixes
