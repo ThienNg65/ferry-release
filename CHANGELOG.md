@@ -2,6 +2,16 @@
 
 Public release notes for Ferry. Download binaries from [Releases](../../releases).
 
+## 1.7.1 (2026-12-01)
+
+### Bug Fixes
+
+* **ssh:** use portable octal escapes for remote delete paths
+
+### Miscellaneous Chores
+
+* migrate Node.js 22 to 24 LTS
+
 ## 1.7.0 (2026-11-30)
 
 ### Features
