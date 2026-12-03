@@ -2,6 +2,12 @@
 
 Public release notes for Ferry. Download binaries from [Releases](../../releases).
 
+## 1.9.1 (2026-12-03)
+
+### Bug Fixes
+
+* **unzip:** skip POSIX shell tests on Windows runners
+
 ## 1.8.1 (2026-12-02)
 
 ### Bug Fixes
