@@ -2,6 +2,22 @@
 
 Public release notes for Ferry. Download binaries from [Releases](../../releases).
 
+## 1.8.1 (2026-12-02)
+
+### Bug Fixes
+
+* reliability, recovery & hardening remediation
+* **sidecar:** guard wsExtension exitProcess to fire at most once
+* **ui:** eliminate panel toggle/maximize lag, dock overlap, and 3-pane resizer jank
+
+### Miscellaneous Chores
+
+* **scripts:** add deterministic v1.8.0 Dark & Light hero demo recorder
+
+### Continuous Integration
+
+* filter macOS external-link check and parallelize verify
+
 ## 1.8.0 (2026-12-01)
 
 ### Features
