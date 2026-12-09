@@ -2,6 +2,12 @@
 
 Public release notes for Ferry. Download binaries from [Releases](../../releases).
 
+## 1.10.1 (2026-12-09)
+
+### Bug Fixes
+
+* **release:** deduplicate 1.10.0 changelog and gate release PRs
+
 ## 1.9.1 (2026-12-03)
 
 ### Bug Fixes
