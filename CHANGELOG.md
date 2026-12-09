@@ -2,6 +2,16 @@
 
 Public release notes for Ferry. Download binaries from [Releases](../../releases).
 
+## 1.11.0 (2026-12-09)
+
+### Features
+
+* **license:** refine Free/Pro limits, add Pro customization gates, and update paywall copy
+
+### Bug Fixes
+
+* **license:** align in-app refund window (7-day), AI quota copy, and TERMS.md
+
 ## 1.10.1 (2026-12-09)
 
 ### Bug Fixes
