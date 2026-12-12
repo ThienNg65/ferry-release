@@ -2,6 +2,32 @@
 
 Public release notes for Ferry. Download binaries from [Releases](../../releases).
 
+## 1.12.0 (2026-12-12)
+
+### Features
+
+* **Workbench & AI Companion:** Updated the Ambient Inset Workbench layout and AI Companion experience.
+* **Site Management:** Redesigned the site management interface with a global status indicator and smooth scroll fade.
+* **Signed App Updates:** Added cryptographic Ed25519 signature verification for update manifests.
+* **Microsoft Store:** Added an in-app review prompt with automatic cooldowns on errors.
+
+### Improvements
+
+* **File Browser Layout:** Moved file navigation next to the path bar and anchored panel collapse controls to their edges.
+* **Interface Polish:** Improved tooltips, keyboard focus rings, delayed loading indicators, quiet prefetching, and smoother pane resizing.
+* **Responsive File Panes:** Refined narrow file pane headers, active pane highlights, and keyboard focus behavior.
+
+### Bug Fixes
+
+* **Live Log Tailing:** Added renderer acknowledgement throttling so high-volume log tails stay responsive.
+* **Transfers & Remote Editing:** Stopped stalled edit re-uploads cleanly instead of hanging, and checked SFTP liveness per channel rather than per request.
+* **Session & License Stability:** Preserved cleanup state across disconnects and failed reconnects, kept proxy banners intact while absorbing late SSH stream errors, and revalidated licenses hourly while the app remains open.
+
+### Security
+
+* **Editor Macros:** Executed user macros inside an isolated QuickJS sandbox instead of `new Function`.
+* **Host & Proxy Hardening:** Closed security gaps in external file opening, proxy secret handling, AI quota checks, and the dock resizer.
+
 ## 1.11.0 (2026-12-09)
 
 ### Features
