@@ -2,6 +2,27 @@
 
 Public release notes for Ferry. Download binaries from [Releases](../../releases).
 
+## 1.13.0 (2026-12-15)
+
+### Features
+
+* **distribution:** add Linux WebKitGTK shell, packaging, and macOS Direct DMG
+* **release:** wire Linux x64 and gated macOS Direct publishing
+* **ui:** refine flat-edged prism glass panels, analogous ambient wash, and frosted overlays
+* **updater:** support signed cross-platform direct updates for Linux and macOS
+
+### Bug Fixes
+
+* **license:** use stable OS machine identifiers
+* **macos:** bound sidecar shutdown and handle EOF
+* **macos:** gate dev hooks from release builds and validate WKScriptMessage origin
+* **msix:** set Package/Properties/DisplayName to Ferry - SSH Client
+* **sidecar:** use platform opener for external files
+
+### Documentation
+
+* **release:** replace legacy v0.18.1 bridge guidance in public README template
+
 ## 1.12.0 (2026-12-12)
 
 ### Features
