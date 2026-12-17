@@ -2,6 +2,12 @@
 
 Public release notes for Ferry. Download binaries from [Releases](../../releases).
 
+## 1.14.1 (2026-12-17)
+
+### Bug Fixes
+
+* **release:** compare public asset blobs by Git SHA for &gt;1MB files
+
 ## 1.13.0 (2026-12-15)
 
 ### Features
