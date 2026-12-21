@@ -2,6 +2,12 @@
 
 Public release notes for Ferry. Download binaries from [Releases](../../releases).
 
+## 1.15.0 (2026-12-21)
+
+### Features
+
+* **ui:** add reusable Holiday Seasonal Theme and Lifetime 25% Holiday Discount promo
+
 ## 1.14.1 (2026-12-17)
 
 ### Bug Fixes
