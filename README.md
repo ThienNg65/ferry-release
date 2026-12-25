@@ -1,8 +1,8 @@
-# Ferry
+# Ferry — Lightweight SSH Client & SFTP Workspace
 
 **Files, terminal, live logs, and server monitoring in one lightweight desktop app for Windows, Linux, and macOS, over a single SSH connection.**
 
-Ferry is a local-first SSH/SFTP desktop workspace for developers, sysadmins, and DevOps engineers. Instead of separate WinSCP, PuTTY, log tail, and monitoring windows, you connect once and manage remote files, run commands, watch live logs, and inspect server health side by side.
+Ferry is a local-first SSH/SFTP desktop workspace for developers, sysadmins, and DevOps engineers. Instead of separate WinSCP, PuTTY, MobaXterm, log tail, and monitoring windows, you connect once and manage remote files, run commands, watch live logs, and inspect server health side by side.
 
 > **Website:** [www.ferryssh.com](https://www.ferryssh.com) · **Install from:** [Microsoft Store](https://apps.microsoft.com/detail/9PJPWK568P53) · [GitHub Releases](../../releases/latest)
 
@@ -75,6 +75,12 @@ Updates are delivered through this repository's GitHub Releases (`ThienNg65/ferr
 ## Plans
 
 Ferry's **Free** plan may be used for personal or commercial work with core SFTP, SSH terminal, folder sync, live log tailing, and server monitoring. **Ferry Pro** (available with a 7-day trial on [www.ferryssh.com](https://www.ferryssh.com)) unlocks unlimited saved sites, simultaneous tabs, concurrent live logs, layout/editor customization, and unlimited BYO Google Gemini AI chats.
+
+## Comparisons & Guides
+
+- **By platform:** [Windows SSH Client](https://www.ferryssh.com/ssh-client-for-windows) · [Linux SSH Client](https://www.ferryssh.com/ssh-client-for-linux) · [macOS SSH Client (Beta)](https://www.ferryssh.com/ssh-client-for-macos)
+- **Alternatives:** [Ferry vs. WinSCP](https://www.ferryssh.com/vs/winscp) · [Ferry vs. MobaXterm](https://www.ferryssh.com/vs/mobaxterm) · [Ferry vs. PuTTY](https://www.ferryssh.com/vs/putty) · [Ferry vs. Termius](https://www.ferryssh.com/vs/termius)
+- **Developer guides:** [All SSH & SFTP Guides](https://www.ferryssh.com/guides)
 
 ## Support
 
