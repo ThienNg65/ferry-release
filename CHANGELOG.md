@@ -2,6 +2,38 @@
 
 Public release notes for Ferry. Download binaries from [Releases](../../releases).
 
+## 1.16.0 (2026-12-26)
+
+### Features
+
+* **files:** add synchronized browsing for lockstep dual-pane navigation, refs #429
+* **monitor:** add interactive remote process explorer
+* **sites:** import sites from MobaXterm and Termius CSV files
+* **terminal:** Live SSH syntax highlighting (Sysadmin & Network presets + custom regex rules)
+* **ui:** keep work visible and transfers safe
+
+### Bug Fixes
+
+* **ci:** install npm dependencies in release-pr-checks
+* **ci:** pin valid actions/github-script v7 SHA in event bridge
+* **fs:** guard and time out remote SFTP copies
+* **linux:** cache and replay direct endpoint on renderer init
+* **linux:** clear direct endpoint cache on exit and verify replay
+* **mas:** gate ProBadge, holiday promo, and UpgradeProDialog on license.loaded
+* **mas:** hide unavailable license actions in Store builds
+* **monitor:** catch unhandled rejections from post-kill refreshOnce and cancel pending TERM timer
+* **ui:** consolidate overlapping connection error notifications
+* **update:** fail closed without packaged signing key
+
+### Miscellaneous Chores
+
+* **ci:** disarm event bridge for local reconcile-first controller
+* **ci:** migrate event bridge to Ferry Scrum and remove legacy phase/approval workflows
+
+### Continuous Integration
+
+* bump googleapis/release-please-action
+
 ## 1.15.0 (2026-12-21)
 
 ### Features
